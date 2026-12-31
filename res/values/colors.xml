@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The Evolution X Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Icon colors of the Settings homepage -->
+    <color name="icon_blue_variant_fg">#004D68</color>
+    <color name="icon_blue_variant_bg">#BDE9FF</color>
+    <color name="icon_blue_fg">#04409F</color>
+    <color name="icon_blue_bg">#D0E4FF</color>
+    <color name="icon_pink_fg">#8D0053</color>
+    <color name="icon_pink_bg">#FFD8EF</color>
+    <color name="icon_orange_fg">#753403</color>
+    <color name="icon_orange_bg">#FFDCC3</color>
+    <color name="icon_yellow_fg">#6D3A01</color>
+    <color name="icon_yellow_bg">#FFE07C</color>
+    <color name="icon_purple_fg">#5629A4</color>
+    <color name="icon_purple_bg">#EEDCFE</color>
+    <color name="icon_grey_fg">#474747</color>
+    <color name="icon_grey_bg">#E3E3E3</color>
+</resources>

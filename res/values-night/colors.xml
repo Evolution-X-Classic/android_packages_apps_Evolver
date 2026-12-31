@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The Evolution X Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <color name="icon_blue_variant_bg">#67D4FF</color>
+    <color name="icon_blue_bg">#A1C9FF</color>
+    <color name="icon_pink_bg">#FFAEE4</color>
+    <color name="icon_orange_bg">#FFB683</color>
+    <color name="icon_yellow_bg">#FCBD00</color>
+    <color name="icon_purple_bg">#D9BAFD</color>
+    <color name="icon_grey_bg">#C7C7C7</color>
+</resources>

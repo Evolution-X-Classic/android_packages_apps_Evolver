@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The Evolution X Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name" translatable="false">Evolver</string>
+    <string name="app_summary">Customize your device</string>
+
+    <!-- Pages -->
+    <string name="themes_title">Themes</string>
+    <string name="themes_summary">Colors, fonts, icons</string>
+    <string name="lock_screen_title">Lock screen</string>
+    <string name="lock_screen_summary">Clock, widgets, ambient display</string>
+    <string name="status_bar_title">Status bar</string>
+    <string name="status_bar_summary">Clock, icons, indicators</string>
+    <string name="quick_settings_title">Quick Settings</string>
+    <string name="quick_settings_summary">Tiles, sliders, layout</string>
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_summary">Heads-up, appearance</string>
+    <string name="power_menu_title">Power menu</string>
+    <string name="power_menu_summary">Actions, appearance</string>
+    <string name="gestures_title">Gestures</string>
+    <string name="gestures_summary">Taps, swipes, shakes</string>
+    <string name="about_title">About</string>
+    <string name="about_summary">Links, community</string>
+
+    <!-- About -->
+    <string name="logo_description" translatable="false">Evolution X</string>
+    <string name="about_intro">Evolution X is a custom Android ROM that aims to replicate the Google Pixel experience with added customization. Based on the LineageOS Project.</string>
+    <string name="about_links_category">Links</string>
+    <string name="about_website_title">Website</string>
+    <string name="about_website_summary">Visit the Evolution X website</string>
+    <string name="about_source_title">Source code</string>
+    <string name="about_source_summary">Browse the code on GitHub</string>
+    <string name="about_discord_title" translatable="false">Discord</string>
+    <string name="about_discord_summary">Chat with the community</string>
+    <string name="about_x_title" translatable="false">X</string>
+    <string name="about_x_summary">Follow Evolution X news</string>
+</resources>

@@ -1,0 +1,20 @@
+//
+// SPDX-FileCopyrightText: The Evolution X Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+android_test {
+    name: "EvolverTests",
+    test_suites: ["device-tests"],
+    srcs: ["src/**/*.kt"],
+    use_resource_processor: true,
+    platform_apis: true,
+    certificate: "platform",
+    static_libs: [
+        "Evolver-core",
+        "SpaLibTestUtils",
+        "androidx.test.ext.junit",
+        "androidx.test.runner",
+    ],
+    kotlincflags: ["-Xjvm-default=all"],
+}
