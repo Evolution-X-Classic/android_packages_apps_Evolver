@@ -23,7 +23,7 @@ class EvolverSearchTest {
 
     @Test
     fun queryDynamicRawData_everyRowOpensAPage() {
-        val uri = "content://org.evolution.evolver.tests/settings/dynamic_indexables_raw".toUri()
+        val uri = "content://${context.packageName}/settings/dynamic_indexables_raw".toUri()
         val titles = mutableListOf<String?>()
 
         context.contentResolver.query(uri, null, null, null)!!.use { cursor ->

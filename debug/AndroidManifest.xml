@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The Evolution X Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<!-- Merged into the debug build of Gradle only -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application>
+        <!-- Settings only lists system apps, so add a launcher icon -->
+        <activity android:name=".EvolverActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Leave search results to the Evolver of the ROM -->
+        <activity
+            android:name=".EvolverSearchLandingActivity"
+            tools:node="remove" />
+
+        <provider
+            android:name=".EvolverSearchIndexablesProvider"
+            android:authorities="${applicationId}"
+            tools:replace="android:authorities" />
+    </application>
+
+</manifest>

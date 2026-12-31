@@ -1,0 +1,47 @@
+# SPDX-FileCopyrightText: The Evolution X Project
+# SPDX-License-Identifier: Apache-2.0
+
+# Keep the versions in line with prebuilts/sdk/current/androidx and external/, or the closest one
+# that is on Google Maven.
+[versions]
+agp = "9.4.1"
+appcompat = "1.7.1"
+compose = "1.13.0-alpha03"
+compose-material3 = "1.5.0-alpha25" # Copied from the tree
+graphics-shapes = "1.1.0" # 1.2.0-alpha01 in the tree
+kotlin = "2.2.10" # external/kotlinc/build.txt
+lifecycle = "2.12.0-alpha03"
+lottie = "6.5.2" # external/lottie
+material = "1.14.0-alpha02" # 1.14.0 in the tree
+material-icons = "1.7.8"
+mpandroidchart = "v3.1.0-alpha" # external/MPAndroidChart
+navigation = "2.10.2" # 2.11.0-alpha01 in the tree
+test-ext = "1.2.1"
+test-runner = "1.6.2"
+truth = "1.4.4" # external/truth
+window = "1.6.0-alpha05"
+
+[libraries]
+androidx-appcompat = { module = "androidx.appcompat:appcompat", version.ref = "appcompat" }
+androidx-compose-foundation = { module = "androidx.compose.foundation:foundation", version.ref = "compose" }
+androidx-compose-material-icons = { module = "androidx.compose.material:material-icons-extended", version.ref = "material-icons" }
+androidx-compose-material-ripple = { module = "androidx.compose.material:material-ripple", version.ref = "compose" }
+androidx-compose-material3 = { module = "androidx.compose.material3:material3", version.ref = "compose-material3" }
+androidx-compose-ui-test = { module = "androidx.compose.ui:ui-test-junit4", version.ref = "compose" }
+androidx-compose-ui-test-manifest = { module = "androidx.compose.ui:ui-test-manifest", version.ref = "compose" }
+androidx-compose-ui-tooling-preview = { module = "androidx.compose.ui:ui-tooling-preview", version.ref = "compose" }
+androidx-graphics-shapes = { module = "androidx.graphics:graphics-shapes-android", version.ref = "graphics-shapes" }
+androidx-lifecycle-runtime-compose = { module = "androidx.lifecycle:lifecycle-runtime-compose", version.ref = "lifecycle" }
+androidx-navigation-compose = { module = "androidx.navigation:navigation-compose", version.ref = "navigation" }
+androidx-test-ext = { module = "androidx.test.ext:junit", version.ref = "test-ext" }
+androidx-test-runner = { module = "androidx.test:runner", version.ref = "test-runner" }
+androidx-window = { module = "androidx.window:window", version.ref = "window" }
+lottie-compose = { module = "com.airbnb.android:lottie-compose", version.ref = "lottie" }
+material = { module = "com.google.android.material:material", version.ref = "material" }
+mpandroidchart = { module = "com.github.PhilJay:MPAndroidChart", version.ref = "mpandroidchart" }
+truth = { module = "com.google.truth:truth", version.ref = "truth" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-library = { id = "com.android.library", version.ref = "agp" }
+compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }

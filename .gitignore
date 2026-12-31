@@ -1,0 +1,8 @@
+.gradle
+.idea
+*.iml
+/build
+/gradle/*/build
+/local.properties
+/system_libs
+/.system_libs.*

@@ -5,3 +5,15 @@ version = 1
 SPDX-PackageName = "Evolver"
 SPDX-PackageSupplier = "The Evolution X Project"
 SPDX-PackageDownloadLocation = "https://github.com/Evolution-X-Classic/android_packages_apps_Evolver"
+
+[[annotations]]
+path = [".gitignore"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "The Evolution X Project"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["gradle/wrapper/**", "gradlew", "gradlew.bat"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2007-2023 Gradle, Inc."
+SPDX-License-Identifier = "Apache-2.0"
